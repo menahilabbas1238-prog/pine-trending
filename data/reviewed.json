@@ -253,6 +253,7 @@
     "elementalsouls/Claude-BugHunter",
     "getarcaneapp/arcane",
     "jingyaogong/minimind",
-    "firecrawl/firecrawl"
+    "firecrawl/firecrawl",
+    "nginx/nginx"
   ]
 }
