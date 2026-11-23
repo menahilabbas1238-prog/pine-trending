@@ -254,6 +254,7 @@
     "getarcaneapp/arcane",
     "jingyaogong/minimind",
     "firecrawl/firecrawl",
-    "nginx/nginx"
+    "nginx/nginx",
+    "openvinotoolkit/openvino"
   ]
 }
