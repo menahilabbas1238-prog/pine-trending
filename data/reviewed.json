@@ -255,6 +255,7 @@
     "jingyaogong/minimind",
     "firecrawl/firecrawl",
     "nginx/nginx",
-    "openvinotoolkit/openvino"
+    "openvinotoolkit/openvino",
+    "google-labs-code/stitch-skills"
   ]
 }
