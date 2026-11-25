@@ -256,6 +256,7 @@
     "firecrawl/firecrawl",
     "nginx/nginx",
     "openvinotoolkit/openvino",
-    "google-labs-code/stitch-skills"
+    "google-labs-code/stitch-skills",
+    "mjmirza/app-store-compliance"
   ]
 }
