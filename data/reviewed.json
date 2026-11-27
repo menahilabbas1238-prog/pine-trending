@@ -257,6 +257,7 @@
     "nginx/nginx",
     "openvinotoolkit/openvino",
     "google-labs-code/stitch-skills",
-    "mjmirza/app-store-compliance"
+    "mjmirza/app-store-compliance",
+    "Tracer-Cloud/opensre"
   ]
 }
