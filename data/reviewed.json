@@ -258,6 +258,7 @@
     "openvinotoolkit/openvino",
     "google-labs-code/stitch-skills",
     "mjmirza/app-store-compliance",
-    "Tracer-Cloud/opensre"
+    "Tracer-Cloud/opensre",
+    "toeverything/AFFiNE"
   ]
 }
