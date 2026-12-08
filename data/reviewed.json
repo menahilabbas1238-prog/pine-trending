@@ -264,6 +264,7 @@
     "zhouxiaoka/autoclip",
     "bitcoin/bitcoin",
     "Infisical/infisical",
-    "Niko1221/Strata"
+    "Niko1221/Strata",
+    "ChromeDevTools/chrome-devtools-mcp"
   ]
 }
