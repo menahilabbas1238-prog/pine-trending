@@ -265,6 +265,7 @@
     "bitcoin/bitcoin",
     "Infisical/infisical",
     "Niko1221/Strata",
-    "ChromeDevTools/chrome-devtools-mcp"
+    "ChromeDevTools/chrome-devtools-mcp",
+    "magnitudedev/magnitude"
   ]
 }
