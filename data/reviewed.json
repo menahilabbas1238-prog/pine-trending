@@ -266,6 +266,7 @@
     "Infisical/infisical",
     "Niko1221/Strata",
     "ChromeDevTools/chrome-devtools-mcp",
-    "magnitudedev/magnitude"
+    "magnitudedev/magnitude",
+    "langbot-app/LangBot"
   ]
 }
