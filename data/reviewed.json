@@ -272,6 +272,7 @@
     "zed-industries/gpui",
     "twobirdsfly/Hentai-Park",
     "abhinavxd/libredesk",
-    "BitterSecurity/Decepticon"
+    "BitterSecurity/Decepticon",
+    "openai/plugins"
   ]
 }
