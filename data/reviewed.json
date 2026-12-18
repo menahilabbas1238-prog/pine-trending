@@ -274,6 +274,7 @@
     "abhinavxd/libredesk",
     "BitterSecurity/Decepticon",
     "openai/plugins",
-    "danieldaeschle/rusty-teams"
+    "danieldaeschle/rusty-teams",
+    "google-gemini/gemini-skills"
   ]
 }
