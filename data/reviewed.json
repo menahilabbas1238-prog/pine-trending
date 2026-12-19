@@ -275,6 +275,7 @@
     "BitterSecurity/Decepticon",
     "openai/plugins",
     "danieldaeschle/rusty-teams",
-    "google-gemini/gemini-skills"
+    "google-gemini/gemini-skills",
+    "Leonxlnx/cinetic"
   ]
 }
