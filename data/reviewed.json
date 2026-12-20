@@ -276,6 +276,7 @@
     "openai/plugins",
     "danieldaeschle/rusty-teams",
     "google-gemini/gemini-skills",
-    "Leonxlnx/cinetic"
+    "Leonxlnx/cinetic",
+    "google/GNM"
   ]
 }
