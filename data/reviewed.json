@@ -281,6 +281,7 @@
     "HiveForensics-AI/knolo-core",
     "sickn33/agentic-awesome-skills",
     "NVIDIA/NOCA",
-    "mlflow/mlflow"
+    "mlflow/mlflow",
+    "nextlevelbuilder/ui-ux-pro-max-skill"
   ]
 }
